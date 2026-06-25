@@ -124,6 +124,19 @@ When you ask about a topic not in Core Frameworks below, I read the relevant cha
 - [glossary.md](glossary.md) — all key terms with definitions
 - [patterns.md](patterns.md) — techniques & design patterns with trade-offs
 - [cheatsheet.md](cheatsheet.md) — decision rules & quick-reference tables
+- [visualizations.md](visualizations.md) — when/what to render as interactive Artifact explainers for human study
+
+---
+
+## Interactive Visualizations (human study)
+
+When a human is **studying** an animatable concept — not mid-interview-design or
+estimation — I can build a self-contained interactive explainer via the Artifact
+tool (e.g. tokens dripping from a rate-limiter bucket, keys remapping on a
+consistent-hashing ring). I offer this for catalog concepts and generate on
+opt-in; an explicit "visualize this" works for any animatable concept. See
+[visualizations.md](visualizations.md) for the trigger rules, concept catalog,
+and build spec.
 
 ---
 
