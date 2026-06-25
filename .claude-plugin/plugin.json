@@ -1,6 +1,6 @@
 {
   "name": "system-design",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "System-design interview frameworks on demand: the 4-step method, back-of-envelope estimation, CAP/quorum, consistent hashing, fanout, plus 28 worked system designs. A study companion based on Alex Xu's books.",
   "author": {
     "name": "Khanh Truong Vu",
