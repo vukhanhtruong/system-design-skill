@@ -1,0 +1,45 @@
+System Design — Claude Code Skill
+==================================
+
+ATTRIBUTION
+-----------
+The system-design concepts, frameworks, mental models, and worked system
+designs referenced in this repository originate from:
+
+    "System Design Interview — An Insider's Guide", Volumes 1 & 2
+    by Alex Xu (Volume 2 co-authored with Sahn Lam)
+    Published by ByteByteGo — https://bytebytego.com
+
+These works are copyrighted by their authors and publisher. All rights to the
+underlying ideas' original expression, figures, and diagrams remain with them.
+
+WHAT THIS REPOSITORY CONTAINS
+-----------------------------
+- Independently written, paraphrased summaries of frameworks and techniques,
+  reorganized into a question-answering skill structure.
+- Original scaffolding: skill metadata, topic-to-chapter routing, on-demand
+  loading logic, glossary/cheatsheet/pattern tables.
+
+WHAT THIS REPOSITORY DOES NOT CONTAIN
+-------------------------------------
+- The book's text reproduced verbatim.
+- The book's figures, diagrams, or images.
+- Any ByteByteGo proprietary assets.
+
+PURPOSE
+-------
+This repository is an educational / personal study companion. It is intended to
+complement — not replace — the original books. Please purchase the books to
+support the authors: https://bytebytego.com
+
+TAKEDOWN
+--------
+If you are a rights holder with a concern about any content here, open a GitHub
+issue or contact the maintainer. Disputed content will be removed promptly on
+request.
+
+LICENSE SCOPE
+-------------
+The MIT license in the LICENSE file applies ONLY to the original code and
+scaffolding authored for this skill. It does NOT grant any rights to the
+underlying book content, which remains the property of its copyright holders.
