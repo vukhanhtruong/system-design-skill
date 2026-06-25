@@ -1,0 +1,16 @@
+{
+  "name": "system-design-skill",
+  "owner": {
+    "name": "Khanh Truong Vu",
+    "email": "vukhanhtruong@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "system-design",
+      "source": "./",
+      "description": "System-design interview frameworks and 28 worked designs, loaded on demand. Invoke with /system-design or ask a system-design question.",
+      "version": "1.0.0",
+      "license": "MIT"
+    }
+  ]
+}
