@@ -12,7 +12,7 @@ A [Claude Code](https://docs.claude.com/en/docs/claude-code) plugin that puts sy
 ## Install
 
 ```
-/plugin marketplace add vukhanhtruong/system-design-skill
+/plugin marketplace add v11g/system-design-skill
 /plugin install system-design@system-design-skill
 ```
 
@@ -32,13 +32,13 @@ cp -r system-design-skill/skills/system-design ~/.claude/skills/
 
 ## When to reach for `/system-design`
 
-| Situation | What it gives you |
-|---|---|
-| **Interview prep** | The 4-step framework, estimation numbers, and 28 worked designs to practice against |
-| **Early architecture thinking** | "Shard or replicate?" "Push or pull?" "CP or AP?" — the trade-off and *why* |
-| **Learning a concept** | Deep, on-demand explanations of consistent hashing, quorum, fanout, sagas, erasure coding… |
-| **Design review** | Sanity-check your design against the book's patterns and surface failure modes |
-| **System templates** | A starting blueprint for URL shortener, chat, payments, YouTube, S3, leaderboard, and more |
+| Situation                       | What it gives you                                                                          |
+| ------------------------------- | ------------------------------------------------------------------------------------------ |
+| **Interview prep**              | The 4-step framework, estimation numbers, and 28 worked designs to practice against        |
+| **Early architecture thinking** | "Shard or replicate?" "Push or pull?" "CP or AP?" — the trade-off and _why_                |
+| **Learning a concept**          | Deep, on-demand explanations of consistent hashing, quorum, fanout, sagas, erasure coding… |
+| **Design review**               | Sanity-check your design against the book's patterns and surface failure modes             |
+| **System templates**            | A starting blueprint for URL shortener, chat, payments, YouTube, S3, leaderboard, and more |
 
 **Not for:** production configuration. It gives interview-altitude reasoning, not exact APIs, limits, or pricing. For real builds, pair it with current vendor docs (Redis, DynamoDB, Kafka, AWS…).
 
@@ -47,6 +47,7 @@ cp -r system-design-skill/skills/system-design ~/.claude/skills/
 ## Sample prompts
 
 **Browse / meta**
+
 ```
 what chapters do you have?
 show me the core frameworks
@@ -54,6 +55,7 @@ what's in the cheatsheet?
 ```
 
 **Explain a topic** — the skill finds and reads the right chapter
+
 ```
 explain consistent hashing
 how does fanout work?
@@ -64,6 +66,7 @@ saga vs TC-C vs 2PC
 ```
 
 **Design a system** — full 4-step walkthrough
+
 ```
 design a URL shortener
 walk me through designing a chat system
@@ -72,6 +75,7 @@ design a payment system
 ```
 
 **Interview practice**
+
 ```
 run a mock interview: design a notification system
 quiz me on the 4-step framework
@@ -80,6 +84,7 @@ what latency numbers should I memorize?
 ```
 
 **Decision / trade-off**
+
 ```
 shard or replicate for read-heavy load?
 push vs pull for a feed with celebrities?
@@ -88,6 +93,7 @@ CP or AP for a shopping cart?
 ```
 
 **Review your design**
+
 ```
 review my design: [paste] — what failure modes did I miss?
 did I handle idempotency right in this payment flow?
